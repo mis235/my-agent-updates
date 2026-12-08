@@ -1,7 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.10",
-  "apk": "MyAgent-10.apk",
-  "sha256": "8637c2a44093f7150477a55017020958f6e1f734e2a4334d15f10b3f03383d09",
-  "notes": "Automatic updates are now on."
+  "versionCode": 11,
+  "versionName": "1.0.11",
+  "apk": "MyAgent-11.apk",
+  "sha256": "29d98e1254c34e16aa8b8f933ae3f0657c7c3253d91b965730ad24b0e094621e",
+  "apk_full": "MyAgent-Full-11.apk",
+  "sha256_full": "c52a0bf89853e0c9b5d2d452e0821b7e72eb3e20e4ae23c0fda2f295b31680a1",
+  "notes": "Standard and Full editions."
 }
