@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0.12",
-  "apk": "MyAgent-12.apk",
-  "sha256": "b518b1e8846b271b33399f1cf1d930ea4f5e16fc42c055d10d1b357b4003057d",
-  "apk_full": "MyAgent-Full-12.apk",
-  "sha256_full": "f466663c0a182dbe4e83004467615733269a78cf8a43ce690fe874c6ab351083",
-  "notes": "Standard edition no longer asks for SMS permission (Play Protect fix). SMS cards open Messages with the text ready."
+  "versionCode": 13,
+  "versionName": "1.0.13",
+  "apk": "MyAgent-13.apk",
+  "sha256": "e9f53b546048a7978786a484eeeba4b9814d61d7594317011adbe5eade6ab5be",
+  "apk_full": "MyAgent-Full-13.apk",
+  "sha256_full": "64fee1103aef988174e53f905f9f38a2a5bfa034dd3a75e5b5be73f1aaf047ac",
+  "notes": "New: Sarvam AI brain and live 1:1 voice call (\ud83d\udcde) with natural Indian voices."
 }
