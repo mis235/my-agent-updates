@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "1.0.16",
-  "apk": "MyAgent-16.apk",
-  "sha256": "ec16ec684fefabb2de16629aa6fe2a79db6349c24d278c46a159f5e894e74851",
-  "apk_full": "MyAgent-Full-16.apk",
-  "sha256_full": "09cb33f8f2827e41de8bb22b95f12ea144b0cbe0102333aab1c45d178dec60f5",
-  "notes": "New cute look! Choose a pet agent that blinks, smiles and moves its lips when it talks."
+  "versionCode": 17,
+  "versionName": "1.0.17",
+  "apk": "MyAgent-17.apk",
+  "sha256": "2fc378d111adf8d2d0372988a2f1815340d2251f752516cb20f33a43cd55de43",
+  "apk_full": "MyAgent-Full-17.apk",
+  "sha256_full": "ce8b768347eaf0c838d984af4f825463135c8787ff66a6274c59b03e20d8da14",
+  "notes": "Meet Gullu \ud83d\udc18 \u2013 a new 3D baby elephant agent. All pets now look soft and 3D."
 }
