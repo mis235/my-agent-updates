@@ -1,9 +1,9 @@
 {
-  "versionCode": 19,
-  "versionName": "1.0.19",
-  "apk": "MyAgent-19.apk",
-  "sha256": "0aaa9955dd40ee0f7380a0413bf5ba043795cdcd1bf97903a6130eb64f68212d",
-  "apk_full": "MyAgent-Full-19.apk",
-  "sha256_full": "c42d6436b4f930d177da12daaa933be18c51feb126053d00db969feb4fe9de07",
-  "notes": "Meet Jugnu \u2728 \u2013 a glowing firefly agent whose heart lights up when it talks."
+  "versionCode": 23,
+  "versionName": "1.0.23",
+  "apk": "MyAgent-23.apk",
+  "sha256": "87d33af3902acc746adc99a4230a9b1fce481bca359eb825afded4cb67738309",
+  "apk_full": "MyAgent-Full-23.apk",
+  "sha256_full": "a9c0301a98aeeb9095839632eed38fd0784b565371397cafaddc33012f905cb1",
+  "notes": "Your bunny is now the agent \ud83d\udc30 \u2013 16 poses that change with what she's doing, and chattier replies."
 }
