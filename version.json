@@ -1,9 +1,9 @@
 {
-  "versionCode": 23,
-  "versionName": "1.0.23",
-  "apk": "MyAgent-23.apk",
-  "sha256": "87d33af3902acc746adc99a4230a9b1fce481bca359eb825afded4cb67738309",
-  "apk_full": "MyAgent-Full-23.apk",
-  "sha256_full": "a9c0301a98aeeb9095839632eed38fd0784b565371397cafaddc33012f905cb1",
-  "notes": "Your bunny is now the agent \ud83d\udc30 \u2013 16 poses that change with what she's doing, and chattier replies."
+  "versionCode": 24,
+  "versionName": "1.0.24",
+  "apk": "MyAgent-24.apk",
+  "sha256": "28fcf706f553eb01468973fcb8add75f446eeef0d3bd095c120cd6915cbea4d6",
+  "apk_full": "MyAgent-Full-24.apk",
+  "sha256_full": "e7979b678fd22bc2702268283056fac24f44b325e2fd9538675bcc0dd5146c73",
+  "notes": "New 1:1 home with your floating bunny \u2013 gestures while talking, tap to pet her, your data at a glance."
 }
