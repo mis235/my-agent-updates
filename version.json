@@ -1,9 +1,9 @@
 {
-  "versionCode": 17,
-  "versionName": "1.0.17",
-  "apk": "MyAgent-17.apk",
-  "sha256": "2fc378d111adf8d2d0372988a2f1815340d2251f752516cb20f33a43cd55de43",
-  "apk_full": "MyAgent-Full-17.apk",
-  "sha256_full": "ce8b768347eaf0c838d984af4f825463135c8787ff66a6274c59b03e20d8da14",
-  "notes": "Meet Gullu \ud83d\udc18 \u2013 a new 3D baby elephant agent. All pets now look soft and 3D."
+  "versionCode": 19,
+  "versionName": "1.0.19",
+  "apk": "MyAgent-19.apk",
+  "sha256": "0aaa9955dd40ee0f7380a0413bf5ba043795cdcd1bf97903a6130eb64f68212d",
+  "apk_full": "MyAgent-Full-19.apk",
+  "sha256_full": "c42d6436b4f930d177da12daaa933be18c51feb126053d00db969feb4fe9de07",
+  "notes": "Meet Jugnu \u2728 \u2013 a glowing firefly agent whose heart lights up when it talks."
 }
