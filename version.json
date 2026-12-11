@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "1.0.13",
-  "apk": "MyAgent-13.apk",
-  "sha256": "e9f53b546048a7978786a484eeeba4b9814d61d7594317011adbe5eade6ab5be",
-  "apk_full": "MyAgent-Full-13.apk",
-  "sha256_full": "64fee1103aef988174e53f905f9f38a2a5bfa034dd3a75e5b5be73f1aaf047ac",
-  "notes": "New: Sarvam AI brain and live 1:1 voice call (\ud83d\udcde) with natural Indian voices."
+  "versionCode": 14,
+  "versionName": "1.0.14",
+  "apk": "MyAgent-14.apk",
+  "sha256": "658cca406ea13f448c494020e22a5d643212ce2c0bf7b025562e544192c9017e",
+  "apk_full": "MyAgent-Full-14.apk",
+  "sha256_full": "0399d7a0f48404d967e0e2719c1f42d4b02610eec478101d4fe4560ac8adeefa",
+  "notes": "Updates now install by themselves. Includes Sarvam AI live voice call (\ud83d\udcde)."
 }
