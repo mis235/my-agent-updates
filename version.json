@@ -1,9 +1,9 @@
 {
-  "versionCode": 25,
-  "versionName": "1.0.25",
-  "apk": "MyAgent-25.apk",
-  "sha256": "dbb84f25b3732af4dee80e8316a4363c9d8e9f08acb486dd264e43b7f5643d42",
-  "apk_full": "MyAgent-Full-25.apk",
-  "sha256_full": "f734c48a94bdb7d6399ad14c33a44f21515714dadd768b56241d31bec9aba72f",
-  "notes": "Several people can now use one phone, each with their own PIN and private data."
+  "versionCode": 29,
+  "versionName": "1.0.29",
+  "apk": "MyAgent-29.apk",
+  "sha256": "b7f9db94f7b075d84815fbfc9001b2ec732474f60830ac08b9f5de1cb0659bd4",
+  "apk_full": "MyAgent-Full-29.apk",
+  "sha256_full": "6b07ec7d249c201b94ac139301a80518c51fca199d5671674a98721882a68c48",
+  "notes": "Meet Robo Bunny \u2013 your new agent. Several people per phone with their own PIN."
 }
