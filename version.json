@@ -1,9 +1,9 @@
 {
-  "versionCode": 29,
-  "versionName": "1.0.29",
-  "apk": "MyAgent-29.apk",
-  "sha256": "b7f9db94f7b075d84815fbfc9001b2ec732474f60830ac08b9f5de1cb0659bd4",
-  "apk_full": "MyAgent-Full-29.apk",
-  "sha256_full": "6b07ec7d249c201b94ac139301a80518c51fca199d5671674a98721882a68c48",
-  "notes": "Meet Robo Bunny \u2013 your new agent. Several people per phone with their own PIN."
+  "versionCode": 31,
+  "versionName": "1.0.31",
+  "apk": "MyAgent-31.apk",
+  "sha256": "db1a40d94d998f526c67c7313cf774e275b2dc6c2a224641a20055cd257f7365",
+  "apk_full": "MyAgent-Full-31.apk",
+  "sha256_full": "2898801e3a45b367a4853c0b7070cedddb39746b251c3069804ee266045dacb2",
+  "notes": "Log in with Google. Robo Bunny now blinks, looks around, moves its mouth while talking and tilts its head."
 }
