@@ -1,9 +1,9 @@
 {
-  "versionCode": 24,
-  "versionName": "1.0.24",
-  "apk": "MyAgent-24.apk",
-  "sha256": "28fcf706f553eb01468973fcb8add75f446eeef0d3bd095c120cd6915cbea4d6",
-  "apk_full": "MyAgent-Full-24.apk",
-  "sha256_full": "e7979b678fd22bc2702268283056fac24f44b325e2fd9538675bcc0dd5146c73",
-  "notes": "New 1:1 home with your floating bunny \u2013 gestures while talking, tap to pet her, your data at a glance."
+  "versionCode": 25,
+  "versionName": "1.0.25",
+  "apk": "MyAgent-25.apk",
+  "sha256": "dbb84f25b3732af4dee80e8316a4363c9d8e9f08acb486dd264e43b7f5643d42",
+  "apk_full": "MyAgent-Full-25.apk",
+  "sha256_full": "f734c48a94bdb7d6399ad14c33a44f21515714dadd768b56241d31bec9aba72f",
+  "notes": "Several people can now use one phone, each with their own PIN and private data."
 }
