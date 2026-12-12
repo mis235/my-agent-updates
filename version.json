@@ -1,9 +1,9 @@
 {
-  "versionCode": 31,
-  "versionName": "1.0.31",
-  "apk": "MyAgent-31.apk",
-  "sha256": "db1a40d94d998f526c67c7313cf774e275b2dc6c2a224641a20055cd257f7365",
-  "apk_full": "MyAgent-Full-31.apk",
-  "sha256_full": "2898801e3a45b367a4853c0b7070cedddb39746b251c3069804ee266045dacb2",
-  "notes": "Log in with Google. Robo Bunny now blinks, looks around, moves its mouth while talking and tilts its head."
+  "versionCode": 32,
+  "versionName": "1.0.32",
+  "apk": "MyAgent-32.apk",
+  "sha256": "b5eea4bec01e467e71a4dd704f8b0ed73bcaae76cd48c6763f6c8267cfe9f3d5",
+  "apk_full": "MyAgent-Full-32.apk",
+  "sha256_full": "778b1de6a09f5d32abf7662e4746828e33115528d3b8d44348a5c3811d53e144",
+  "notes": "Control your phone by voice: camera, calls, apps, torch, alarms and more. Fixed the home screen overlap."
 }
