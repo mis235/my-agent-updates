@@ -1,0 +1,16 @@
+name: Fetch wake-word model
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p models
+          curl -fL -o models/wake-en-in.zip https://alphacephei.com/vosk/models/vosk-model-small-en-in-0.4.zip
+          sha256sum models/wake-en-in.zip
+          unzip -l models/wake-en-in.zip | head -30
+          git config user.name mis235; git config user.email mis235@users.noreply.github.com
+          git add models && git commit -m "Add offline wake-word model (Vosk small en-IN 0.4, Apache-2.0)" && git push

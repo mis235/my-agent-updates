@@ -1,0 +1,11 @@
+{
+  "versionCode": 62,
+  "versionName": "1.0.62",
+  "apk": "MyAgent-62.apk",
+  "sha256": "b4ed620aefba466f242f630af335fcf48d7fe1ceccd7b21c28a4b07f6e274714",
+  "apk_full": "MyAgent-Full-62.apk",
+  "sha256_full": "bc28382f68ed1baada0a08ab88d354846a9b2bdfd1d6db1bec89894173284133",
+  "notes": "Shopping up to checkout (you pay). No more 'Just once / Always' box. UPI app opens with payee and amount filled in (you enter the PIN).",
+  "helper_apk": "MyAgentHelper.apk",
+  "helper_sha256": "6234726ec214fa14bb22a32e494cace93d525090128ee0f1ba3e0361b4b5fb75"
+}
